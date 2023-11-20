@@ -11,6 +11,7 @@
     "type": "git",
     "url": "git+https://github.com/giulianofertonani/express-motores-de-pantalla"
   },
+  "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
